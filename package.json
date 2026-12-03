@@ -52,13 +52,13 @@
   "homepage": "https://github.com/msanguineti/git-oneflow#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.10.1",
     "typescript": "^5.3.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
     "commander": "^15.1.0",
